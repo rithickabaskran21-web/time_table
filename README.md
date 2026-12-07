@@ -23,7 +23,7 @@ Add your timetable using `<td>` tag.
 Execute the program using runserver command.
 
 # PROGRAM
-'''
+```
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
@@ -254,7 +254,7 @@ REGISTER NUMBER: 26915841
 </body>
 </html>
 
-'''
+```
 # OUTPUT
 ![alt text](<Screenshot 2026-12-06 211535.png>)
 
